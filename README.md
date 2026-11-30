@@ -1,8 +1,8 @@
 <p align="center">
   <samp>
-    <a href="https://akrambgh.tech">me</a> .
-    <a href="https://akrem.me/projects">projects</a> .
-    <a href="https://gitlab.com/BarriBarri20">gitlab</a>
+    <a href="https://akrambgh.com">me</a> .
+    <a href="https://akrambgh.com/agent">talk to my assistant</a> .
+    <a href="https://lakrimosa.vercel.app">LAKRIMOSA</a>
   </samp>
 </p>
 <p align="center">
